@@ -1,8 +1,8 @@
 {
-  "issued_at": "2026-12-08T18:03:00",
+  "issued_at": "2026-12-09T16:26:00",
   "timezone": "Australia/Sydney",
-  "observations_up_to": "2026-12-07T23:00:00",
-  "base_day": "2026-12-07",
+  "observations_up_to": "2026-12-08T23:00:00",
+  "base_day": "2026-12-08",
   "pm25_threshold_ug_m3": 25.0,
   "min_valid_hours": 18,
   "decision_threshold": 0.0909,
@@ -16,11 +16,11 @@
   "forecasts": [
     {
       "horizon": "today",
-      "target_day": "2026-12-08",
+      "target_day": "2026-12-09",
       "delay_days": 0,
       "inputs_age_days": 1,
       "stations_on_advisory_with_sensor": 0,
-      "stations_on_advisory_without_sensor": 1,
+      "stations_on_advisory_without_sensor": 0,
       "validation": {
         "2019-20 smoke": {
           "with_sensor": {
@@ -128,7 +128,7 @@
     },
     {
       "horizon": "tomorrow",
-      "target_day": "2026-12-09",
+      "target_day": "2026-12-10",
       "delay_days": 1,
       "inputs_age_days": 2,
       "stations_on_advisory_with_sensor": 0,
@@ -239,5 +239,5 @@
       }
     }
   ],
-  "generated": "2026-12-08T07:03:20+00:00"
+  "generated": "2026-12-09T05:26:07+00:00"
 }
