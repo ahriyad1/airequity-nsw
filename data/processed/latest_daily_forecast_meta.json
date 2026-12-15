@@ -1,8 +1,8 @@
 {
-  "issued_at": "2026-12-14T20:26:00",
+  "issued_at": "2026-12-16T02:21:00",
   "timezone": "Australia/Sydney",
-  "observations_up_to": "2026-12-13T23:00:00",
-  "base_day": "2026-12-13",
+  "observations_up_to": "2026-12-15T23:00:00",
+  "base_day": "2026-12-15",
   "pm25_threshold_ug_m3": 25.0,
   "min_valid_hours": 18,
   "decision_threshold": 0.0909,
@@ -16,7 +16,7 @@
   "forecasts": [
     {
       "horizon": "today",
-      "target_day": "2026-12-14",
+      "target_day": "2026-12-16",
       "delay_days": 0,
       "inputs_age_days": 1,
       "stations_on_advisory_with_sensor": 0,
@@ -128,7 +128,7 @@
     },
     {
       "horizon": "tomorrow",
-      "target_day": "2026-12-15",
+      "target_day": "2026-12-17",
       "delay_days": 1,
       "inputs_age_days": 2,
       "stations_on_advisory_with_sensor": 0,
@@ -239,5 +239,5 @@
       }
     }
   ],
-  "generated": "2026-12-14T09:26:20+00:00"
+  "generated": "2026-12-15T15:21:23+00:00"
 }
